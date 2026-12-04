@@ -21,6 +21,6 @@ Set up [Paperclip](https://github.com/paperclipai/paperclip) and hire your AI ag
 
 **Videos**
 
-- [you need to try Paperclip RIGHT NOW!](https://www.youtube.com/watch?v=7RVf25Rg0Mc) by NetworkChuck (28 min): what Paperclip is and how a company of AI agents works. He sets Paperclip up by hand; QuickClip does those steps for you.
+- [you need to try Paperclip RIGHT NOW!](https://youtu.be/7RVf25Rg0Mc?si=2rh8yav6E8s8E14J) by NetworkChuck (28 min): what Paperclip is and how a company of AI agents works. He sets Paperclip up by hand; QuickClip does those steps for you.
 
 QuickClip was made with AI (Claude) and comes with no warranty. It is not affiliated with Paperclip.
